@@ -1,17 +1,17 @@
 // src/index.d.ts
 
-type Gender = 'male' | 'female';
+export type Gender = 'male' | 'female';
 
-interface Person {
+export interface User {
     name: string;
     age: number;
     gender: Gender;
 }
 
-interface Employee extends Person {
+export interface Employee extends User {
     company: string;
 }
 
-declare function getPersons(): Person[];
+export declare function getPersons(): User[];
 
-declare function personToString(person: Person | Employee): string;
+export declare function personToString(person: User | Employee): string;
